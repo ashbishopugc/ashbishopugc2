@@ -47,7 +47,7 @@ const categories = work.categories.filter((c) => work.videos.some((v) => v.categ
             </span>
             <span class="meta">
               <span class="brand">{v.brand}</span>
-              <span class="caps cat">{v.category}{v.tag && <> · <span class="tag">{v.tag}</span></>}</span>
+              <span class="caps cat">{v.category}{v.tag && <> <span class="tag">· {v.tag}</span></>}</span>
             </span>
           </button>
         </li>
@@ -96,6 +96,6 @@ const categories = work.categories.filter((c) => work.videos.some((v) => v.categ
   .meta { padding: 0 6px; display: grid; gap: 4px; }
   .brand { font: 700 clamp(0.9rem, 3.4vw, 1.0625rem)/1.2 var(--font-display); color: var(--reign); }
   .cat { color: var(--muted); font-size: 0.6875rem; }
-  .tag { color: var(--reign); }
+  .tag { color: var(--reign); white-space: nowrap; }
   .empty { margin-top: 16px; color: var(--muted); }
 </style>
